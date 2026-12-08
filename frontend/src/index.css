@@ -1,0 +1,56 @@
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Dark Theme */
+:root {
+  --bg-primary: #020817;
+  --bg-card: #0f172a;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-color: #1e293b;
+  --accent-color: #3b82f6;
+   --accent-hover: #2563eb;
+  --bg-secondary: #0f172a;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Light Theme */
+html.light-theme {
+  --bg-primary: #f8fafc;
+  --bg-card: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-color: #e2e8f0;
+  --accent-color: #2563eb;
+  --accent-hover: #1d4ed8;
+  --bg-secondary: #ffffff;
+  --shadow-color: rgba(15, 23, 42, 0.08);
+}
+
+html.light-theme body {
+  background: white;
+  color: black;
+}
+

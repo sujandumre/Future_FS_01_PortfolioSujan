@@ -1,0 +1,113 @@
+
+import { Code2 } from "lucide-react";
+import { ProjectCard } from "./ProjectCard";
+import "./Projects.css";
+
+const projects = [
+  {
+    title: "Pro Connect",
+    category: "Social Networking Platform",
+    description:
+      "A LinkedIn-inspired social networking platform where users can create profiles, share posts, interact with content, and manage professional connections.",
+    technologies: [
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redux",
+      "JWT",
+      "Docker"
+    ],
+    image: "/projects/pro-connect.png",
+    github:
+      "https://github.com/sujandumre/Building-a-Social-Media-Platform-Linkedin",
+    demo: "https://linkedinsocialmedia.vercel.app/",
+    featured: true,
+  },
+  {
+    title: "ShopEase",
+    category: "E-commerce Application",
+    description:
+      "A full-stack e-commerce application designed to provide users with a smooth online shopping experience, including product browsing, authentication, cart, and wishlist functionality.",
+    technologies: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS"
+    ],
+    image: "/projects/shopease.png",
+    github:
+      "https://github.com/sujandumre/Ecommerece-Website-",
+    demo: null,
+    featured: false,
+  },
+  {
+    title: "Wanderlust",
+    category: "Accommodation Booking Platform",
+    description:
+      "An Airbnb-inspired accommodation platform built to explore property listings and manage the accommodation booking experience.",
+    technologies: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "EJS",
+      "Passport.js",
+      "Cloudinary"
+    ],
+    image: "/projects/wanderlust.png",
+    github:
+      "https://github.com/sujandumre/Airbnb-project",
+    demo: null,
+    featured: false,
+  },
+];
+
+export const Projects = () => {
+  return (
+    <section className="projects-section" id="projects">
+      <div className="projects-container">
+
+        <div className="projects-heading">
+          <span className="section-tag">MY WORK</span>
+
+          <h2>
+            Featured <span>Projects</span>
+          </h2>
+
+          <p>
+            Here are some of the projects I've developed
+            while learning and building my skills in
+            full-stack web development.
+          </p>
+        </div>
+
+        <div className="projects-grid">
+          {projects.map((project) => (
+            <ProjectCard
+              key={project.title}
+              project={project}
+            />
+          ))}
+        </div>
+
+        <div className="more-projects">
+          <Code2 size={20} />
+          <p>
+            More projects and development experiments
+            are available on my GitHub profile.
+          </p>
+
+          <a
+            href="https://github.com/sujandumre"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore GitHub
+          </a>
+        </div>
+
+      </div>
+    </section>
+  );
+};
