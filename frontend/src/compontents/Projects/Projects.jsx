@@ -61,6 +61,29 @@ const projects = [
     demo: null,
     featured: false,
   },
+
+{
+  title: "LeadFlow",
+  category: "Client Lead Management System",
+  description:
+    "A full-stack client lead management application built to help businesses organize, track, and manage potential customers through a centralized dashboard with lead status updates, notes, and follow-up management.",
+  technologies: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "JWT",
+    "Axios",
+    "CSS"
+  ],
+  image: "/projects/leadflow.png",
+  github:
+    "https://github.com/sujandumre/FUTURE_FS_02-LeadFlow",
+  demo: "https://leadflowgeneration.vercel.app/",
+  featured: true,
+},
+
 ];
 
 export const Projects = () => {
@@ -91,21 +114,7 @@ export const Projects = () => {
           ))}
         </div>
 
-        <div className="more-projects">
-          <Code2 size={20} />
-          <p>
-            More projects and development experiments
-            are available on my GitHub profile.
-          </p>
-
-          <a
-            href="https://github.com/sujandumre"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Explore GitHub
-          </a>
-        </div>
+        
 
       </div>
     </section>
