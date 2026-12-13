@@ -1,50 +1,4 @@
 
-// import { Link } from "react-router-dom";
-// import "./Hero.css";
-
-
-// export const Hero = () => {
-//   return (
-//     <section className="hero">
-//       <div className="hero-content">
-
-//         <span className="hero-badge">Hello! I'm</span>
-
-//         <h1 className="hero-title">
-//           Sujan<span> Dumre</span>
-//         </h1>
-
-//         <h2 className="hero-subtitle">Full-Stack Developer</h2>
-
-//         <p className="hero-description">
-//           Building elegant solutions to complex problems with
-//           modern technologies.
-//         </p>
-
-//         <div className="hero-buttons">
-//           <a href="#contacts" className="hero-button primary">
-//             Contact Me
-//           </a>
-
-//           <a href="#projects" className="hero-button secondary">
-//             View Projects
-//           </a>
-//         </div>
-//       </div>
-
-//       <div className="hero-code-card">
-//         {/* Keep your existing developer code-card JSX here */}
-
-//       </div>
-//     </section>
-    
-
-    
-//   );
-
-// };
-
-
 
 
 import "./Hero.css";
@@ -67,8 +21,7 @@ export const Hero = () => {
         </h2>
 
         <p className="hero-description">
-          Building elegant solutions to complex problems with
-          modern technologies.
+          Hi, I'm Sujan Dumre — a Full Stack Developer based in Kathmandu, Nepal. I build modern, responsive, and scalable web applications, combining intuitive user experiences with powerful backend solutions to bring ideas to life.
         </p>
 
         <div className="hero-buttons">
