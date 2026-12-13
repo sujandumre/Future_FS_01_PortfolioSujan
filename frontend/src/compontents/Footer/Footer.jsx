@@ -66,7 +66,7 @@ export const Footer = () => {
 
           <div className="footer-bottom-right">
             <a
-              href="https://github.com/sujandumre"
+              href="https://www.sujandumre.com.np/"
               target="_blank"
               rel="noopener noreferrer"
             >
