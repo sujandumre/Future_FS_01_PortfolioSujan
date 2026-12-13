@@ -52,7 +52,6 @@ const projects = [
       "Express.js",
       "MongoDB",
       "EJS",
-      "Passport.js",
       "Cloudinary"
     ],
     image: "/projects/wanderlust.png",
