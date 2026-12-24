@@ -17,7 +17,7 @@ export const Hero = () => {
         </h1>
 
         <h2 className="hero-subtitle">
-          Software Engineer | Full Stack Developer 
+          Software Engineer 
         </h2>
 
         <p className="hero-description">
