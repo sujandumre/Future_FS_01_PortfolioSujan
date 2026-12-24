@@ -17,11 +17,11 @@ export const Hero = () => {
         </h1>
 
         <h2 className="hero-subtitle">
-          Full-Stack Developer
+          Software Engineer | Full Stack Developer 
         </h2>
 
         <p className="hero-description">
-          Hi, I'm Sujan Dumre — a Full Stack Developer based in Kathmandu, Nepal. I build modern, responsive, and scalable web applications, combining intuitive user experiences with powerful backend solutions to bring ideas to life.
+          Hi, I'm Sujan Dumre — a Software Engineer based in Kathmandu, Nepal. I build modern, responsive, and scalable web applications, combining intuitive user experiences with powerful backend solutions to bring ideas to life.
         </p>
 
         <div className="hero-buttons">
