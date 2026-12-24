@@ -43,23 +43,25 @@ const projects = [
     featured: false,
   },
   {
-    title: "Wanderlust",
-    category: "Accommodation Booking Platform",
-    description:
-      "An Airbnb-inspired accommodation platform built to explore property listings and manage the accommodation booking experience.",
-    technologies: [
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "EJS",
-      "Cloudinary"
-    ],
-    image: "/projects/wanderlust.png",
-    github:
-      "https://github.com/sujandumre/Airbnb-project",
-    demo: null,
-    featured: false,
-  },
+  title: "NEPSE Stock Price Analysis",
+  category: "AI-Powered Stock Market Prediction Platform",
+  description:
+    "An AI-powered NEPSE stock analysis platform integrating LSTM-based stock price prediction with FinBERT financial sentiment analysis to analyze historical market data and forecast stock prices.",
+  technologies: [
+    "React.js",
+    "Node.js",
+    "Python",
+    "TensorFlow",
+    "LSTM",
+    "FinBERT",
+    "SQL"
+  ],
+  image: "/projects/nepse.png",
+  github:
+    "https://github.com/sujandumre/Stock_Market_project",
+  demo: null,
+  featured: true,
+},
 
 {
   title: "LeadFlow",
