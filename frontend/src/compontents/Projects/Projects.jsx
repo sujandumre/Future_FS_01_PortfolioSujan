@@ -102,7 +102,7 @@ export const Projects = () => {
           <p>
             Here are some of the projects I've developed
             while learning and building my skills in
-            full-stack web development.
+            Software Engineer.
           </p>
         </div>
 

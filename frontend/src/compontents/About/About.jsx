@@ -17,7 +17,7 @@ export const About =()=> {
           </h2>
 
           <p>
-            I'm a passionate Full Stack Developer dedicated to building
+            I'm a passionate Software Engineer dedicated to building
             modern, responsive, and user-friendly web applications.
             I enjoy transforming ideas into real-world digital solutions
             using React, Next.js, Django, Python, and JavaScript.

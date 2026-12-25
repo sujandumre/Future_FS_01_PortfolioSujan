@@ -20,7 +20,7 @@ const achievements = [
   },
   {
     icon: Code2,
-    title: "Full-Stack Projects",
+    title: "Software Engineer",
     category: "Development",
     description:
       "Built full-stack applications including Pro Connect, ShopEase, and Wanderlust using modern web technologies.",

@@ -25,13 +25,7 @@ export const Hero = () => {
         </p>
 
         <div className="hero-buttons">
-          {/* <Link to="/contacts" className="hero-button primary">
-            Contact Me
-          </Link>
-
-          <Link to="/projects" className="hero-button secondary">
-            View Projects
-          </Link> */}
+         
 
           <a href="#contacts" className="hero-button primary">
              Contact Me

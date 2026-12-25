@@ -287,11 +287,11 @@ export const Contact = () => {
             <div className="availability-card">
               <h4>
                 <span className="availability-dot"></span>
-                OPEN TO DEVELOPER OPPORTUNITIES
+                OPEN TO Software Engineer OPPORTUNITIES
               </h4>
 
               <p>
-                Interested in full-stack development roles,
+                Interested in Software Engineer roles,
                 internships, freelance projects, and collaborations.
                 Let's connect and build something meaningful.
               </p>

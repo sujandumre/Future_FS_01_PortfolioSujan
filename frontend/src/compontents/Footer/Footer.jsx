@@ -33,7 +33,7 @@ export const Footer = () => {
             </a>
 
             <p>
-              Full-Stack Developer & Computer Engineering Student.
+              Software Engineer & Computer Engineering Student.
               Building modern web applications and exploring
               DevOps and Cloud technologies.
             </p>
