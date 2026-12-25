@@ -13,7 +13,7 @@ export const About =()=> {
           <span className="section-tag">ABOUT ME</span>
 
           <h2>
-            Full Stack <span>Developer</span>
+            Software <span>Engineer</span>
           </h2>
 
           <p>
